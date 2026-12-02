@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /medora/api/
+
+Sitemap: https://erygrmn.github.io/medora/sitemap.xml
